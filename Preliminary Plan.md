@@ -20,24 +20,37 @@ We will collaborate on GitHub using version control and shared issue tracking. C
 ## Datasets
 
 ### 1. Financial Dataset
-- **Source:** Yahoo Finance or Alpha Vantage API
-- **Content:** Historical daily price and volume data for ESG-related ETFs, including:
+
+- **Source:** Yahoo Finance API (accessed via `yfinance` in Python)
+- **Content:** Historical daily closing prices and volume for three sustainability-related ETFs:
   - iShares ESG Aware MSCI USA ETF (`ESGU`)
   - iShares Global Clean Energy ETF (`ICLN`)
   - Invesco Solar ETF (`TAN`)
-- **Format:** CSV or JSON (via Python API)
-- **License:** Complies with Yahoo Finance/Alpha Vantage terms
-- **Integrity Check:** Use SHA-256 checksums of retrieved files
-- **Rationale:** Measures investor activity through price and volume
+- **Format:** JSON (fetched via API and converted to CSV for processing)
+- **License:** Publicly available for academic use; adheres to Yahoo Finance terms of service
+- **Acquisition:** Programmatic via Python script using the `yfinance` package. Ticker-based querying by date.
+- **Integrity Check:** We will calculate and store SHA-256 checksums of downloaded CSVs to verify consistency.
+- **Rationale:** ETF price and volume data serve as quantitative proxies for investor behavior and interest in sustainable investing themes. By aligning ETF movement with trends in social media discussions, we aim to evaluate potential leading indicators.
 
 ### 2. Social Media Dataset
-- **Source:** Twitter API v2 (or Reddit API)
-- **Content:** Posts using sustainability-related keywords such as:
-  - "ESG", "green investing", "climate change", "sustainable finance", "clean energy"
-- **Format:** JSON (raw API data)
-- **License:** Complies with API terms of service; data will not be redistributed
-- **Integrity Check:** Logs of API queries and sample hash checks
-- **Rationale:** Captures shifts in public discussion that may relate to investor behavior
+
+- **Source:** Kaggle (specific dataset TBA)
+- **Example Candidates:**
+  - *Tweets about Climate Change*
+  - *Sustainable Investing Social Media Sentiment Dataset*
+- **Content:** Posts or tweets tagged with sustainability-related keywords such as:
+  - “climate change”
+  - “ESG”
+  - “green energy”
+  - “sustainable investing”
+  - “net zero”
+- **Format:** CSV or JSON (varies by dataset)
+- **Original Source Traceability:** We will identify the original data source (Twitter API) and cite it in our final report. We will ensure the dataset meets academic/research redistribution licenses (Creative Commons).
+- **License:** As defined on the Kaggle dataset page. We will adhere to any restrictions (non-commercial use) and not redistribute the dataset itself—only analysis and summary results.
+- **Acquisition:** Programmatic using the Kaggle CLI
+- **Integrity Check:** We will generate SHA-256 hash values after downloading and log them with each file to ensure data integrity.
+- **Rationale:** This dataset captures public sentiment and attention around sustainability. By analyzing keyword frequency, co-occurrence, and sentiment over time, we aim to determine whether certain terms are more predictive of ESG investment behavior.
+
 
 ## Timeline
 
