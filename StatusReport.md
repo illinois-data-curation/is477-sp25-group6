@@ -10,7 +10,7 @@
 ---
 
 ## 1 . Purpose of This Report  
-This interim report (1 200 words) details progress on all tasks defined in our
+This interim report (1200 words) details progress on all tasks defined in our
 [Preliminary Plan], links every artifact currently in
 the repository, updates the project timeline, and explains changes.  
 
