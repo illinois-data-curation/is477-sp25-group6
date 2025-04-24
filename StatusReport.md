@@ -59,7 +59,7 @@ the repository, updates the project timeline, and explains changes.
 | Final GitHub release | Both | 01 May | 01 May | ⏳ |
 | Zenodo archive + DOI | Both | 01 May | 01 May | ⏳ |
 
-Colour key — ✅ done 🔄 in progress ⏳ upcoming
+Color key — ✅ done 🔄 in progress ⏳ upcoming
 
 ---
 
