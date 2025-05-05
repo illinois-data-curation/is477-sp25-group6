@@ -3,3 +3,8 @@ data/finance/
 data/social/
 results/plots/highres/
 data/processed/merged_daily.csv
+.venv/
+data/finance/
+data/social/
+data/processed/merged_daily.csv
+results/plots/highres/
