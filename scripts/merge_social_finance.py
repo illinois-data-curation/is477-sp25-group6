@@ -8,12 +8,12 @@ data/processed/merged_daily.csv
 """
 import pandas as pd, pathlib, sys
 
-ROOT = pathlib.Path(__file__).resolve().parents[1]        # repo root
+ROOT = pathlib.Path.cwd()          # <- use workflow cwd (repo root)
 
 counts_fp = ROOT / "data/processed/social_daily_counts.csv"
 etf_fp    = ROOT / "data/finance/ICLN_prices.csv"
-out_dir   = ROOT / "data/processed"
-out_dir.mkdir(parents=True, exist_ok=True)
+out_fp    = ROOT / "data/processed/merged_daily.csv"
+out_fp.parent.mkdir(parents=True, exist_ok=True)
 
 if not counts_fp.exists():
     sys.exit(f"❌  {counts_fp} not found – run clean_social_data.py first")
