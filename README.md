@@ -1,10 +1,11 @@
 # The Impact of Sustainability Keywords on Investor Interest
 
+**Zenodo Archive:** https://zenodo.org/records/15353404  
 **Final Release:** https://github.com/illinois-data-curation/is477-sp25-group6/releases/tag/final-project
 
 ## Contributors
-- **Chris Liu** — financial dataset lead, integration scripting, visualization  
-- **Kathy Zhong** — social‑media pipeline, text cleaning, documentation  
+- **Chris Liu** (ORCID: 0009-0004-6557-0255) — financial dataset lead, integration scripting, visualization  
+- **Kathy Zhong** (ORCID: 0009-0003-0020-9592) — social‑media pipeline, text cleaning, documentation  
 
 ---
 
@@ -84,7 +85,16 @@ These results confirm a statistically significant leading relationship: peaks in
 
 ---
 
-## Reproducing & Reference
+## Reference
+1. Qian, Edward C. “Climate Change Sentiment Dataset.” GitHub repository, 2024. https://github.com/edwardcqian/climate_change_sentiment
+2. Stooq.com. “Historical Quote Data.” Accessed May 2025 via pandas_datareader. https://stooq.com
+3. Köhler, Tobias, et al. “Snakemake: A Scalable Bioinformatics Workflow Engine.” Bioinformatics 37.20 (2021): 3012–3014.
+4. McKinney, Wes. “Data Structures for Statistical Computing in Python.” Proceedings of the 9th Python in Science Conference, 2010.
+5. Hutto, C.J., & Gilbert, E. “VADER: A Parsimonious Rule‑based Model for Sentiment Analysis of Social Media Text.” Proc. AAAI ICWSM 8.1 (2014): 216‑225.
+
+---
+
+## Reproducing
 
 ```bash
 git clone https://github.com/illinois-data-curation/is477-sp25-group6.git
@@ -100,9 +110,4 @@ pip install -r requirements.txt
 # 3. Execute workflow
 snakemake --cores 1
 
-# 4. Reference
-1. Qian, Edward C. “Climate Change Sentiment Dataset.” GitHub repository, 2024. https://github.com/edwardcqian/climate_change_sentiment
-2. Stooq.com. “Historical Quote Data.” Accessed May 2025 via pandas_datareader. https://stooq.com
-3. Köhler, Tobias, et al. “Snakemake: A Scalable Bioinformatics Workflow Engine.” Bioinformatics 37.20 (2021): 3012–3014.
-4. McKinney, Wes. “Data Structures for Statistical Computing in Python.” Proceedings of the 9th Python in Science Conference, 2010.
-5. Hutto, C.J., & Gilbert, E. “VADER: A Parsimonious Rule‑based Model for Sentiment Analysis of Social Media Text.” Proc. AAAI ICWSM 8.1 (2014): 216‑225.
+
