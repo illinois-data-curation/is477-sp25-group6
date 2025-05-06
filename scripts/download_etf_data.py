@@ -1,4 +1,5 @@
 import pandas_datareader.data as web
+import setuptools       
 import datetime, pathlib, hashlib, os, time
 
 ETFS = ["ESGU", "ICLN", "TAN"]
