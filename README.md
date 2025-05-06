@@ -100,8 +100,7 @@ pip install -r requirements.txt
 # 3. Execute workflow
 snakemake --cores 1
 
-
--## References
+## Reference
 1. Qian, Edward C. “Climate Change Sentiment Dataset.” GitHub repository, 2024. https://github.com/edwardcqian/climate_change_sentiment
 2. Stooq.com. “Historical Quote Data.” Accessed May 2025 via pandas_datareader. https://stooq.com
 3. Köhler, Tobias, et al. “Snakemake: A Scalable Bioinformatics Workflow Engine.” Bioinformatics 37.20 (2021): 3012–3014.
