@@ -1,9 +1,11 @@
 pandas==2.2.2
 numpy==1.26.4
-yfinance==0.2.40
-kaggle==1.6.14
-matplotlib==3.8.4
-scikit-learn==1.4.2      
-vaderSentiment==3.3.2    
+pandas-datareader==0.10.0
 requests==2.31.0
-
+matplotlib==3.8.4
+seaborn==0.13.2
+vaderSentiment==3.3.2
+statsmodels==0.14.1
+scipy==1.13.0
+snakemake==8.10.0
+snakemake==8.10.0
