@@ -1,0 +1,24 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            ICLN_volume   R-squared:                       0.000
+Model:                            OLS   Adj. R-squared:                  0.000
+Method:                 Least Squares   F-statistic:                       nan
+Date:                Mon, 05 May 2025   Prob (F-statistic):                nan
+Time:                        19:33:17   Log-Likelihood:                -25041.
+No. Observations:                1530   AIC:                         5.008e+04
+Df Residuals:                    1529   BIC:                         5.009e+04
+Df Model:                           0                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+count       2.674e+06   7.93e+04     33.706      0.000    2.52e+06    2.83e+06
+==============================================================================
+Omnibus:                      738.035   Durbin-Watson:                   0.298
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4979.519
+Skew:                           2.163   Prob(JB):                         0.00
+Kurtosis:                      10.706   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

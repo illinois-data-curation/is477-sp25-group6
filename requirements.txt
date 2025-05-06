@@ -13,3 +13,5 @@ pandas-datareader==0.10.0
 setuptools>=68.2.2
 distutils-adapter
 distutils-adapter # already added but keep for safety
+statsmodels==0.14.1
+scipy==1.13.0
