@@ -1,6 +1,5 @@
 # The Impact of Sustainability Keywords on Investor Interest
 
-**Zenodo Archive:** [https://doi.org/10.5281/zenodo.1234567](https://doi.org/10.5281/zenodo.1234567)  
 **Final Release:** https://github.com/illinois-data-curation/is477-sp25-group6/releases/tag/final-project
 
 ## Contributors
