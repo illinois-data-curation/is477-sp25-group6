@@ -2,8 +2,7 @@
 
 **Zenodo Archive:** https://zenodo.org/records/15353404  
 **Final Release:** https://github.com/illinois-data-curation/is477-sp25-group6/releases/tag/final-project
-
-**DOI OF Archived Project** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15353404.svg)](https://doi.org/10.5281/zenodo.15353404)
+**DOI Of Archived Project** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15353404.svg)](https://doi.org/10.5281/zenodo.15353404)
 
 
 ## Contributors
