@@ -1,0 +1,69 @@
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job             count
+------------  -------
+all                 1
+analyze             1
+clean_social        1
+merge               1
+total               4
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:27:12 2025]
+localrule clean_social:
+    input: data/social/climate_change_sample_tweets.csv
+    output: data/processed/social_daily_counts.csv
+    jobid: 3
+    reason: Code has changed since last execution
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:27:14 2025]
+Finished job 3.
+1 of 4 steps (25%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:27:14 2025]
+localrule merge:
+    input: data/processed/social_daily_counts.csv, data/finance/ICLN_prices.csv
+    output: data/processed/merged_daily.csv
+    jobid: 2
+    reason: Missing output files: data/processed/merged_daily.csv; Input files updated by another job: data/processed/social_daily_counts.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:27:14 2025]
+Finished job 2.
+2 of 4 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:27:14 2025]
+localrule analyze:
+    input: data/processed/merged_daily.csv
+    output: results/plots/overlay_ICLN.png
+    jobid: 1
+    reason: Input files updated by another job: data/processed/merged_daily.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:27:16 2025]
+Finished job 1.
+3 of 4 steps (75%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:27:16 2025]
+localrule all:
+    input: results/plots/overlay_ICLN.png
+    jobid: 0
+    reason: Input files updated by another job: results/plots/overlay_ICLN.png
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:27:16 2025]
+Finished job 0.
+4 of 4 steps (100%) done
+Complete log: .snakemake/log/2025-05-06T152712.308940.snakemake.log

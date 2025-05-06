@@ -1,0 +1,54 @@
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+all            1
+analyze        1
+merge          1
+total          3
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:39:23 2025]
+localrule merge:
+    input: data/processed/social_weekly_counts.csv, data/finance/ICLN_prices.csv
+    output: data/processed/merged_daily.csv
+    jobid: 2
+    reason: Set of input files has changed since last execution; Code has changed since last execution
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:39:24 2025]
+Finished job 2.
+1 of 3 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:39:24 2025]
+localrule analyze:
+    input: data/processed/merged_daily.csv
+    output: results/plots/overlay_ICLN.png
+    jobid: 1
+    reason: Input files updated by another job: data/processed/merged_daily.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:39:25 2025]
+Finished job 1.
+2 of 3 steps (67%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Tue May  6 15:39:25 2025]
+localrule all:
+    input: results/plots/overlay_ICLN.png
+    jobid: 0
+    reason: Input files updated by another job: results/plots/overlay_ICLN.png
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Tue May  6 15:39:25 2025]
+Finished job 0.
+3 of 3 steps (100%) done
+Complete log: .snakemake/log/2025-05-06T153923.766011.snakemake.log

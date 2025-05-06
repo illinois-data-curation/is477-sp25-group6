@@ -1,0 +1,32 @@
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job        count
+-------  -------
+all            1
+analyze        1
+merge          1
+total          3
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:45:06 2025]
+localrule merge:
+    input: data/processed/social_daily_counts.csv, data/finance/ICLN_prices.csv
+    output: data/processed/merged_daily.csv
+    jobid: 2
+    reason: Code has changed since last execution
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+Waiting at most 5 seconds for missing files.
+MissingOutputException in rule merge in file /Users/chrisliu/Desktop/is477-Group6/Snakefile, line 36:
+Job 2  completed successfully, but some output files are missing. Missing files after 5 seconds. This might be due to filesystem latency. If that is the case, consider to increase the wait time with --latency-wait:
+data/processed/merged_daily.csv (missing locally, parent dir contents: social_daily_counts.csv)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: .snakemake/log/2025-05-05T194506.629430.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.

@@ -1,0 +1,38 @@
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job                count
+---------------  -------
+all                    1
+analyze                1
+clean_social           1
+download_etf           1
+download_social        1
+merge                  1
+total                  6
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:25:02 2025]
+localrule download_etf:
+    output: data/finance/ESGU_prices.csv, data/finance/ICLN_prices.csv, data/finance/TAN_prices.csv
+    jobid: 5
+    reason: Missing output files: data/finance/ICLN_prices.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+RuleException:
+CalledProcessError in file /Users/chrisliu/Desktop/is477-Group6/Snakefile, line 12:
+Command 'set -euo pipefail;  /Users/chrisliu/Desktop/is477-Group6/.venv/bin/python /Users/chrisliu/Desktop/is477-Group6/.snakemake/scripts/tmpqnbps_mk.download_etf_data.py' returned non-zero exit status 1.
+[Mon May  5 19:25:03 2025]
+Error in rule download_etf:
+    jobid: 5
+    output: data/finance/ESGU_prices.csv, data/finance/ICLN_prices.csv, data/finance/TAN_prices.csv
+
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: .snakemake/log/2025-05-05T192502.566147.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.

@@ -1,9 +1,7 @@
-import setuptools                      # already present
+import setuptools                      
 import pandas_datareader.data as web
 import pandas as pd, pathlib, hashlib, datetime, sys
-import time                            # <-- ADD THIS LINE
-
-
+import time                            
 
 ETFS = ["ESGU", "ICLN", "TAN"]
 START = datetime.date(2017, 1, 1)          

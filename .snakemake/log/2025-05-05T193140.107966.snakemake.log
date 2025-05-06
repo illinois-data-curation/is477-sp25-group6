@@ -1,0 +1,95 @@
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Job stats:
+job                count
+---------------  -------
+all                    1
+analyze                1
+clean_social           1
+download_etf           1
+download_social        1
+merge                  1
+total                  6
+
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:31:40 2025]
+localrule download_etf:
+    output: data/finance/ESGU_prices.csv, data/finance/ICLN_prices.csv, data/finance/TAN_prices.csv
+    jobid: 5
+    reason: Missing output files: data/finance/ICLN_prices.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Mon May  5 19:31:46 2025]
+Finished job 5.
+1 of 6 steps (17%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:31:46 2025]
+localrule download_social:
+    output: data/social/climate_change_sample_tweets.csv
+    jobid: 4
+    reason: Code has changed since last execution
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Mon May  5 19:31:47 2025]
+Finished job 4.
+2 of 6 steps (33%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:31:47 2025]
+localrule clean_social:
+    input: data/social/climate_change_sample_tweets.csv
+    output: data/processed/social_daily_counts.csv
+    jobid: 3
+    reason: Input files updated by another job: data/social/climate_change_sample_tweets.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Mon May  5 19:31:49 2025]
+Finished job 3.
+3 of 6 steps (50%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:31:49 2025]
+localrule merge:
+    input: data/processed/social_daily_counts.csv, data/finance/ICLN_prices.csv
+    output: data/processed/merged_daily.csv
+    jobid: 2
+    reason: Input files updated by another job: data/finance/ICLN_prices.csv, data/processed/social_daily_counts.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+[Mon May  5 19:31:49 2025]
+Finished job 2.
+4 of 6 steps (67%) done
+Select jobs to execute...
+Execute 1 jobs...
+
+[Mon May  5 19:31:49 2025]
+localrule analyze:
+    input: data/processed/merged_daily.csv
+    output: results/plots/overlay_ICLN.png
+    jobid: 1
+    reason: Missing output files: results/plots/overlay_ICLN.png; Input files updated by another job: data/processed/merged_daily.csv
+    resources: tmpdir=/var/folders/gt/82h6ft3s24n_vcvbfzksqglw0000gn/T
+
+RuleException:
+WorkflowError in file /Users/chrisliu/Desktop/is477-Group6/Snakefile, line 47:
+Failed to open source file /Users/chrisliu/Desktop/is477-Group6/scripts/eda_analysis.py
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/chrisliu/Desktop/is477-Group6/scripts/eda_analysis.py'
+[Mon May  5 19:31:49 2025]
+Error in rule analyze:
+    jobid: 1
+    input: data/processed/merged_daily.csv
+    output: results/plots/overlay_ICLN.png
+
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: .snakemake/log/2025-05-05T193140.107966.snakemake.log
+WorkflowError:
+At least one job did not complete successfully.

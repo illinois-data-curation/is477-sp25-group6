@@ -1,13 +1,3 @@
-#!/usr/bin/env python
-"""
-Profile the climate‑tweet sample.
-
-Outputs
--------
-assets/social_profile.csv   – keyword frequency table
-assets/keyword_dist.png     – bar chart of those counts
-"""
-
 import pandas as pd, seaborn as sns, matplotlib.pyplot as plt, pathlib, re
 
 CSV = "data/social/climate_change_sample_tweets.csv"

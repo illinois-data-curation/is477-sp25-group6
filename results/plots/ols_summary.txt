@@ -1,23 +1,24 @@
                             OLS Regression Results                            
 ==============================================================================
-Dep. Variable:            ICLN_volume   R-squared:                       0.000
-Model:                            OLS   Adj. R-squared:                  0.000
-Method:                 Least Squares   F-statistic:                       nan
-Date:                Mon, 05 May 2025   Prob (F-statistic):                nan
-Time:                        19:33:17   Log-Likelihood:                -25041.
-No. Observations:                1530   AIC:                         5.008e+04
-Df Residuals:                    1529   BIC:                         5.009e+04
-Df Model:                           0                                         
+Dep. Variable:            ICLN_volume   R-squared:                       0.008
+Model:                            OLS   Adj. R-squared:                  0.006
+Method:                 Least Squares   F-statistic:                     3.475
+Date:                Tue, 06 May 2025   Prob (F-statistic):             0.0630
+Time:                        16:09:20   Log-Likelihood:                -7359.5
+No. Observations:                 411   AIC:                         1.472e+04
+Df Residuals:                     409   BIC:                         1.473e+04
+Df Model:                           1                                         
 Covariance Type:            nonrobust                                         
 ==============================================================================
                  coef    std err          t      P>|t|      [0.025      0.975]
 ------------------------------------------------------------------------------
-count       2.674e+06   7.93e+04     33.706      0.000    2.52e+06    2.83e+06
+const       1.896e+07   3.12e+06      6.075      0.000    1.28e+07    2.51e+07
+count_all  -1.075e+06   5.77e+05     -1.864      0.063   -2.21e+06    5.86e+04
 ==============================================================================
-Omnibus:                      738.035   Durbin-Watson:                   0.298
-Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4979.519
-Skew:                           2.163   Prob(JB):                         0.00
-Kurtosis:                      10.706   Cond. No.                         1.00
+Omnibus:                      171.286   Durbin-Watson:                   0.249
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              806.763
+Skew:                           1.777   Prob(JB):                    6.51e-176
+Kurtosis:                       8.872   Cond. No.                         24.4
 ==============================================================================
 
 Notes:
