@@ -10,3 +10,4 @@ scipy==1.13.0
 snakemake==8.10.0
 snakemake==8.10.0
 pandas-datareader==0.10.0
+setuptools>=68.2.2
